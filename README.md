@@ -1,4 +1,4 @@
-# SitApp
+# Messenger
 
 A messenger for private one-to-one chats, similar to WhatsApp. A new user registers, an administrator approves the account, and after that the user can find people and chat with them in real time. Each message shows whether it was sent, delivered or read.
 
